@@ -1,0 +1,21 @@
+# Patient-level data must never be committed (Oracle Health data use agreement)
+*.csv
+*.rds
+*.RData
+*.rda
+*.parquet
+*.xlsx
+# Generated outputs
+*.png
+*.pdf
+*.html
+*.docx
+# R session files
+.Rhistory
+.Rproj.user/
+.RData
+.DS_Store
+# Notebooks can carry cell outputs with patient-level rows: commit .py exports only
+*.ipynb
+.ipynb_checkpoints/
+apls_data_files/
